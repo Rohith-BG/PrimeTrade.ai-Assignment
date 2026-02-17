@@ -9,6 +9,8 @@ router.post('/v1',authorizeAdmin,createProduct)
 
 router.get('/v1',authenticateUser,getProduct)
 
+router.get('/v1/category',authenticateUser,getProductsByCategory)
+
 router.put('/v1',authorizeAdmin,updateProduct)
 
 router.delete('/v1',authenticateUser,deleteProduct)
